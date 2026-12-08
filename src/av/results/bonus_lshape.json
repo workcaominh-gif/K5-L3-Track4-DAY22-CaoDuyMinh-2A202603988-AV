@@ -1,0 +1,30 @@
+{
+ "easy": {
+  "closeness": {
+   "tp": 210,
+   "mean_iou": 0.629511
+  },
+  "variance": {
+   "tp": 209,
+   "mean_iou": 0.597113
+  },
+  "area": {
+   "tp": 209,
+   "mean_iou": 0.594357
+  }
+ },
+ "hard": {
+  "closeness": {
+   "tp": 361,
+   "mean_iou": 0.483848
+  },
+  "variance": {
+   "tp": 363,
+   "mean_iou": 0.479485
+  },
+  "area": {
+   "tp": 362,
+   "mean_iou": 0.460447
+  }
+ }
+}
